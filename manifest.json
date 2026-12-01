@@ -2,7 +2,7 @@
  "name": "RoccobotOS",
  "short_name": "RoccobotOS",
  "start_url": "./",
- "display": "browser",
+ "display": "standalone",
  "theme_color": "#43b59e",
  "icons": [
   {
@@ -33,6 +33,11 @@
   {
    "src": "android-icon-192x192.png",
    "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "android-chrome-512x512.png",
+   "sizes": "512x512",
    "type": "image/png"
   }
  ]

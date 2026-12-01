@@ -152,6 +152,19 @@
   `tabindex="-1"` sul titolo di arrivo e gli dà il fuoco: si toglie con `outline:none` sui titoli.
   Non costa accessibilità: il fuoco resta dov'è per il lettore di schermo, e col Tab su un titolo
   non ci si arriva.
+- ⚠️⚠️ **Il sito si installa come app: `manifest.json` dichiara `"display": "standalone"` e
+  l'icona da 512 px** (dalla `4.56`, 2026-12-01, scelta dell'utente: finestra propria, senza le
+  barre del browser). Con `"display": "browser"` Chrome per Android offriva solo la scorciatoia,
+  che si apre in una scheda: i criteri di installazione (web.dev, 'install-criteria') vogliono un
+  `display` fra `fullscreen`, `standalone`, `minimal-ui` e `window-controls-overlay`, e le icone da
+  192 e da 512 px. Il valore era `browser` anche prima, per standard, quando il manifest non lo
+  dichiarava.
+  - **La prova è `tests/manifest.test.mjs`** (`node --test`): legge il manifest vero e le
+    dimensioni dei PNG dichiarati.
+  - **Il controllo del browser** è `Page.getInstallabilityErrors` del protocollo di Chromium, e
+    vale solo col Chromium completo (`channel: 'chromium'`, `--headless=new`): la versione senza
+    schermo risponde senza errori anche sul difetto. L'unico errore atteso nel container è
+    `in-incognito`, che dipende dal profilo di prova.
 - **Le sotto-pagine hanno un FAB 'indietro' in alto a sinistra**, verso `index.html`: lo crea
   `Pages.js` con `createElement`, così la fonte è una sola invece di quattro pagine.
 - **Le sotto-pagine non hanno più un `<style>` in testa** (dalla `4.54`, rilievo RoccobotOS-07):
