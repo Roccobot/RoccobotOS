@@ -161,10 +161,12 @@
   dichiarava.
   - **La prova è `tests/manifest.test.mjs`** (`node --test`): legge il manifest vero e le
     dimensioni dei PNG dichiarati.
-  - **L'icona da 512 px è la lettera katakana `U+30C4` resa in Noto Sans JP Bold, `#43B59E` su fondo trasparente** (dalla
-    `4.57`, richiesta dell'utente: prima era un ingrandimento sfocato dell'icona piccola).
-    L'inchiostro è centrato e occupa tutta la larghezza, come nell'icona di prima; le icone più
-    piccole hanno ancora il disegno vecchio.
+  - **Le icone sono la lettera katakana `U+30C4` resa in Noto Sans JP Bold, `#43B59E` su fondo
+    trasparente** (richiesta dell'utente: la 512 px dalla `4.57`, prima un ingrandimento sfocato;
+    tutte le altre PNG e `favicon.ico` dalla `4.58`). Ogni misura è resa direttamente, non ridotta
+    da un'altra, con l'inchiostro centrato su tutta la larghezza, come le icone di prima.
+    `safari-pinned-tab.svg`, che due sotto-pagine dichiarano come `mask-icon`, ha ancora un
+    disegno vecchio.
   - **Il controllo del browser** è `Page.getInstallabilityErrors` del protocollo di Chromium, e
     vale solo col Chromium completo (`channel: 'chromium'`, `--headless=new`): la versione senza
     schermo risponde senza errori anche sul difetto. L'unico errore atteso nel container è
