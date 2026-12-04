@@ -165,8 +165,9 @@
     trasparente** (richiesta dell'utente: la 512 px dalla `4.57`, prima un ingrandimento sfocato;
     tutte le altre PNG e `favicon.ico` dalla `4.58`). Ogni misura è resa direttamente, non ridotta
     da un'altra, con l'inchiostro centrato su tutta la larghezza, come le icone di prima.
-    `safari-pinned-tab.svg`, che due sotto-pagine dichiarano come `mask-icon`, ha ancora un
-    disegno vecchio.
+    `safari-pinned-tab.svg`, che due sotto-pagine dichiarano come `mask-icon`, è dalla `4.59` il
+    contorno della stessa lettera preso dal carattere, in nero: Safari lo colora con il `color`
+    del collegamento.
   - **Il controllo del browser** è `Page.getInstallabilityErrors` del protocollo di Chromium, e
     vale solo col Chromium completo (`channel: 'chromium'`, `--headless=new`): la versione senza
     schermo risponde senza errori anche sul difetto. L'unico errore atteso nel container è
