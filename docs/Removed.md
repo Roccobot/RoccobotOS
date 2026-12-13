@@ -79,8 +79,8 @@
 ## 🎨 I colori passati degli stili
 
 - **Che cosa sono**: i valori di colore che la regola anti-jitter di `Rules.md` (§ '🎨 I valori
-  visivi') citava con la versione dello stile in cui erano entrati. Nella
-  regola restano i valori in vigore; qui la cronologia di quelli sostituiti. La cronologia
+  visivi') citava con la versione dello stile in cui erano entrati. I valori in vigore si
+  leggono nello stile predefinito; qui la cronologia di quelli sostituiti. La cronologia
   completa, versione per versione, è anche in `styles/README.md` e nei commenti dello stile
   predefinito.
 - **Sostituiti fra il 2026-10-23 e il 2026-10-24**, dalla `1.55` alla `1.68` dello stile:
@@ -98,9 +98,9 @@
     `#06120C` a pesca `#FFE1B8` con `#000000`;
   - **`1.68`**: il codice in riga scuro diventa `#6CBC88`, cioè il `#64C486` della `1.63` con la
     saturazione abbassata del 17%.
-- **La misura della regola**: dalla `1.54` alla `1.68` gli stili la rispettavano (la regola lo
-  diceva con quei numeri); le `1.51` e `1.53`, che la violavano, restano citate nella regola,
-  perché ne sono la ragione.
+- **La misura della regola**: dalla `1.54` alla `1.68` gli stili la rispettavano; le `1.51` e
+  `1.53` la violavano (+443, +563 e +392 px, e +112 px di pagina in tema chiaro), ed è la misura
+  da cui la regola è nata.
 - **Si recuperano dai genitori dei commit di `main` che li hanno sostituiti** (il repo non ha
   tag); ogni stile vive nel file col suo numero, rinominato a ogni versione:
   - prima della `1.55`: `git show 7f14f17^:Styles/RoccobotOS154.css`;
